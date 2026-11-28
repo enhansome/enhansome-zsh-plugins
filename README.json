@@ -172,7 +172,7 @@
             "open_issues": 98,
             "owner": "zsh-users",
             "repo": "antigen",
-            "stars": 8364,
+            "stars": 8365,
             "topics": [
               "package-manager",
               "plugin-manager",
@@ -198,7 +198,7 @@
             "open_issues": 5,
             "owner": "AmJaradat01",
             "repo": "awesome-lazy-zsh",
-            "stars": 28,
+            "stars": 29,
             "topics": [
               "automation",
               "awesome",
@@ -440,7 +440,7 @@
             "open_issues": 199,
             "owner": "sorin-ionescu",
             "repo": "prezto",
-            "stars": 14582,
+            "stars": 14584,
             "topics": [
               "cli",
               "framework",
@@ -549,7 +549,7 @@
                 "open_issues": 5,
                 "owner": "toml-lang",
                 "repo": "toml",
-                "stars": 20677,
+                "stars": 20679,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:15:34.618Z"
@@ -764,7 +764,7 @@
             "open_issues": 123,
             "owner": "x-cmd",
             "repo": "x-cmd",
-            "stars": 4767,
+            "stars": 4768,
             "topics": [
               "agent",
               "ai",
@@ -875,7 +875,7 @@
             "open_issues": 13,
             "owner": "zap-zsh",
             "repo": "zap",
-            "stars": 1175,
+            "stars": 1176,
             "topics": [
               "plugin-manager",
               "sh",
@@ -1161,7 +1161,7 @@
             "language": "Shell",
             "license": "MIT",
             "last_commit": "2026-10-25T01:02:21Z",
-            "open_issues": 30,
+            "open_issues": 31,
             "owner": "z-shell",
             "repo": "zi",
             "stars": 916,
@@ -1480,7 +1480,7 @@
                 "open_issues": 341,
                 "owner": "junegunn",
                 "repo": "fzf",
-                "stars": 84516,
+                "stars": 84522,
                 "topics": [
                   "bash",
                   "cli",
@@ -1512,7 +1512,7 @@
                 "open_issues": 98,
                 "owner": "zsh-users",
                 "repo": "antigen",
-                "stars": 8364,
+                "stars": 8365,
                 "topics": [
                   "package-manager",
                   "plugin-manager",
@@ -1558,16 +1558,16 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "🙃   A delightful community-driven (with 2,500+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+                    "description": "🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
                     "homepage": "https://ohmyz.sh",
                     "id": 291137,
                     "language": "Shell",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T15:29:17Z",
-                    "open_issues": 185,
+                    "last_commit": "2026-11-28T04:01:56Z",
+                    "open_issues": 114,
                     "owner": "ohmyzsh",
                     "repo": "ohmyzsh",
-                    "stars": 190925,
+                    "stars": 190874,
                     "topics": [
                       "cli",
                       "cli-app",
@@ -1720,6 +1720,41 @@
           },
           "title": "zshing",
           "first_seen": "2026-08-28T06:15:34.618Z"
+        },
+        {
+          "children": [],
+          "description": "Blazing Fast, Modular, and Aesthetic ZSH Configuration Framework with <10ms (~7–9ms warm) load times. (Tested on an M4)\nThis configuration is designed for speed, modularity, and a beautiful terminal experience. It leverages modern tools like zoxide, fzf, eza, and starship to provide a powerful command-line environment without the bloat. ✨ Key Features",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "A highly optimised, feature rich zsh config with almost under ~20ms load times.",
+            "homepage": null,
+            "id": 633679617,
+            "language": "Shell",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-11-27T06:21:17Z",
+            "open_issues": 1,
+            "owner": "adityastomar67",
+            "repo": "zsh-conf",
+            "stars": 146,
+            "topics": [
+              "aliases",
+              "cli",
+              "config",
+              "oh-my-zsh",
+              "omz",
+              "shell",
+              "theme",
+              "tmux",
+              "zap",
+              "zinit",
+              "zsh",
+              "zshrc",
+              "zshrc-configs"
+            ]
+          },
+          "title": "zsh-conf",
+          "first_seen": "2026-11-28T04:09:24.789Z"
         },
         {
           "children": [],
@@ -2007,6 +2042,31 @@
           "children": [
             {
               "node_type": "item",
+              "title": "omz-plus",
+              "description": "pre-processes the builtin Oh-My-Zsh variables you're already using. By sourcing OMZ Plus! right before you source Oh-My-Zsh, it detects git-hosted plugins, handles cloning and symlinking, and then scrubs those variables back to the basics so that they are ready for oh-my-zsh to use",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Enhance Oh-My-Zsh's $plugins, $ZSH_THEME, and $ZSH_CUSTOM vars",
+                "homepage": null,
+                "id": 1072473884,
+                "language": "Shell",
+                "license": "MIT",
+                "last_commit": "2026-11-25T15:52:59Z",
+                "open_issues": 2,
+                "owner": "mattmc3",
+                "repo": "omz-plus",
+                "stars": 38,
+                "topics": [
+                  "oh-my-zsh",
+                  "ohmyzsh",
+                  "zsh"
+                ]
+              },
+              "first_seen": "2026-11-28T04:09:24.789Z"
+            },
+            {
+              "node_type": "item",
               "title": "awesome-lazy-zsh",
               "description": "automates your ZSH setup with 46 plugins, 5 themes, configuration profiles, and service installation. It installs dependencies, manages Oh My Zsh, and gives you a beautiful interactive CLI to build the terminal environment you want.",
               "children": [],
@@ -2021,7 +2081,7 @@
                 "open_issues": 5,
                 "owner": "AmJaradat01",
                 "repo": "awesome-lazy-zsh",
-                "stars": 28,
+                "stars": 29,
                 "topics": [
                   "automation",
                   "awesome",
@@ -2199,7 +2259,7 @@
             "open_issues": 36,
             "owner": "ryanoasis",
             "repo": "nerd-fonts",
-            "stars": 65314,
+            "stars": 65321,
             "topics": [
               "font",
               "font-awesome",
@@ -2231,10 +2291,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2025-03-06T03:26:32Z",
-            "open_issues": 166,
+            "open_issues": 167,
             "owner": "microsoft",
             "repo": "cascadia-code",
-            "stars": 27975,
+            "stars": 27977,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -2304,10 +2364,7 @@
             "owner": "mozilla",
             "repo": "Fira",
             "stars": 5128,
-            "topics": [
-              "abandoned",
-              "unmaintained"
-            ]
+            "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
         },
@@ -2398,7 +2455,7 @@
                 "open_issues": 199,
                 "owner": "sorin-ionescu",
                 "repo": "prezto",
-                "stars": 14582,
+                "stars": 14584,
                 "topics": [
                   "cli",
                   "framework",
@@ -2431,7 +2488,7 @@
                 "open_issues": 47,
                 "owner": "romkatv",
                 "repo": "zsh4humans",
-                "stars": 2306,
+                "stars": 2307,
                 "topics": [
                   "zsh"
                 ]
@@ -2829,7 +2886,7 @@
                     "open_issues": 98,
                     "owner": "zsh-users",
                     "repo": "antigen",
-                    "stars": 8364,
+                    "stars": 8365,
                     "topics": [
                       "package-manager",
                       "plugin-manager",
@@ -2921,10 +2978,10 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-11-25T22:20:39Z",
-            "open_issues": 162,
+            "open_issues": 165,
             "owner": "ajeetdsouza",
             "repo": "zoxide",
-            "stars": 40780,
+            "stars": 40811,
             "topics": [
               "autojump",
               "bash",
@@ -2962,11 +3019,11 @@
             "id": 292014229,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-24T07:09:11Z",
-            "open_issues": 1999,
+            "last_commit": "2026-11-27T21:09:35Z",
+            "open_issues": 1998,
             "owner": "zellij-org",
             "repo": "zellij",
-            "stars": 36284,
+            "stars": 36317,
             "topics": [
               "multiplexer",
               "terminal",
@@ -2991,7 +3048,7 @@
             "open_issues": 210,
             "owner": "zsh-users",
             "repo": "zsh-autosuggestions",
-            "stars": 36232,
+            "stars": 36235,
             "topics": [
               "autocomplete",
               "autosuggest",
@@ -3019,7 +3076,7 @@
             "open_issues": 219,
             "owner": "zsh-users",
             "repo": "zsh-syntax-highlighting",
-            "stars": 23102,
+            "stars": 23104,
             "topics": [
               "screenshot",
               "shell",
@@ -3072,7 +3129,7 @@
             "open_issues": 20,
             "owner": "marlonrichert",
             "repo": "zsh-autocomplete",
-            "stars": 6804,
+            "stars": 6806,
             "topics": [
               "asynchronous",
               "autocomplete",
@@ -3257,7 +3314,7 @@
             "open_issues": 152,
             "owner": "sobolevn",
             "repo": "git-secret",
-            "stars": 4059,
+            "stars": 4061,
             "topics": [
               "encryption",
               "git",
@@ -3379,7 +3436,7 @@
             "open_issues": 16,
             "owner": "babarot",
             "repo": "enhancd",
-            "stars": 2731,
+            "stars": 2732,
             "topics": [
               "autojump",
               "bash",
@@ -3680,8 +3737,8 @@
             "id": 24296070,
             "language": "Shell",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T17:15:39Z",
-            "open_issues": 7,
+            "last_commit": "2026-11-27T16:01:58Z",
+            "open_issues": 6,
             "owner": "unixorn",
             "repo": "git-extra-commands",
             "stars": 1176,
@@ -3776,7 +3833,7 @@
             "open_issues": 8,
             "owner": "kaplanelad",
             "repo": "shellfirm",
-            "stars": 954,
+            "stars": 955,
             "topics": [
               "agent",
               "ai",
@@ -4119,7 +4176,7 @@
             "open_issues": 3,
             "owner": "michel-kraemer",
             "repo": "zsh-patina",
-            "stars": 575,
+            "stars": 577,
             "topics": [
               "cli",
               "rust",
@@ -4207,6 +4264,27 @@
         },
         {
           "node_type": "item",
+          "title": "defer",
+          "description": "Defers execution of a command until has nothing else to do and is waiting for user input. Its intended purpose is staged startup. It works similarly to Turbo mode in zinit.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Deferred execution of Zsh commands",
+            "homepage": null,
+            "id": 222927141,
+            "language": "Shell",
+            "license": "GPL-3.0",
+            "last_commit": "2024-02-10T06:30:37Z",
+            "open_issues": 2,
+            "owner": "romkatv",
+            "repo": "zsh-defer",
+            "stars": 518,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T06:15:34.618Z"
+        },
+        {
+          "node_type": "item",
           "title": "fzf-marks",
           "description": "Little script to create, navigate and delete bookmarks in and , using the fuzzy finder fzf.",
           "children": [],
@@ -4228,27 +4306,6 @@
               "shell-script",
               "zsh-plugin"
             ]
-          },
-          "first_seen": "2026-08-28T06:15:34.618Z"
-        },
-        {
-          "node_type": "item",
-          "title": "defer",
-          "description": "Defers execution of a command until has nothing else to do and is waiting for user input. Its intended purpose is staged startup. It works similarly to Turbo mode in zinit.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Deferred execution of Zsh commands",
-            "homepage": null,
-            "id": 222927141,
-            "language": "Shell",
-            "license": "GPL-3.0",
-            "last_commit": "2024-02-10T06:30:37Z",
-            "open_issues": 2,
-            "owner": "romkatv",
-            "repo": "zsh-defer",
-            "stars": 517,
-            "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
         },
@@ -4830,7 +4887,7 @@
             "open_issues": 5,
             "owner": "hchbaw",
             "repo": "opp.zsh",
-            "stars": 233,
+            "stars": 232,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -4874,7 +4931,7 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-09-16T09:27:54Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "shreyanth-sureshkrishnaa",
             "repo": "pyroclear",
             "stars": 221,
@@ -16869,7 +16926,7 @@
             "id": 1091598164,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-27T00:50:46Z",
+            "last_commit": "2026-11-28T01:52:32Z",
             "open_issues": 1,
             "owner": "Automaat",
             "repo": "zsh-clean-history",
@@ -17911,7 +17968,7 @@
             "id": 936142683,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-26T07:21:52Z",
+            "last_commit": "2026-11-27T07:18:38Z",
             "open_issues": 0,
             "owner": "phucisstupid",
             "repo": "cowsay.zsh",
@@ -19790,7 +19847,7 @@
             "id": 1375917329,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T17:35:01Z",
+            "last_commit": "2026-11-27T17:17:39Z",
             "open_issues": 1,
             "owner": "FindMalek",
             "repo": "guesswork",
@@ -20622,7 +20679,7 @@
             "license": "MIT",
             "last_commit": "2021-12-06T00:20:24Z",
             "open_issues": 0,
-            "owner": "rj-calvin",
+            "owner": "proof-by-vibes",
             "repo": "up",
             "stars": 4,
             "topics": [
@@ -26701,7 +26758,7 @@
             "id": 1021268545,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T07:40:39Z",
+            "last_commit": "2026-11-28T01:59:02Z",
             "open_issues": 2,
             "owner": "shields",
             "repo": "git-prompt-watcher",
@@ -26956,7 +27013,7 @@
             "license": "MIT",
             "last_commit": "2025-08-18T18:02:29Z",
             "open_issues": 0,
-            "owner": "rj-calvin",
+            "owner": "proof-by-vibes",
             "repo": "gsh",
             "stars": 1,
             "topics": []
@@ -29328,7 +29385,7 @@
             "id": 1346852043,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-15T04:09:31Z",
+            "last_commit": "2026-11-27T07:35:45Z",
             "open_issues": 0,
             "owner": "seankoji-com",
             "repo": "zsh-boot-kit",
@@ -30168,6 +30225,37 @@
         },
         {
           "node_type": "item",
+          "title": "ltree",
+          "description": "Works like the command, but truncates large directories by printing the first n files and summarizing the rest as .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "An Oh My Zsh plugin like `tree` that truncates large directories, showing the first N files and `... M more files`.",
+            "homepage": null,
+            "id": 1465867662,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2026-11-20T20:30:51Z",
+            "open_issues": 0,
+            "owner": "sspathak",
+            "repo": "ltree",
+            "stars": 0,
+            "topics": [
+              "cli",
+              "filesystem",
+              "oh-my-zsh",
+              "oh-my-zsh-plugin",
+              "shell",
+              "terminal",
+              "tree",
+              "zsh",
+              "zsh-plugin"
+            ]
+          },
+          "first_seen": "2026-11-28T04:09:24.789Z"
+        },
+        {
+          "node_type": "item",
           "title": "macos-theme",
           "description": "Adds the theme command, which toggles between light and dark mode in macOS. Requires lux plugin.",
           "children": [],
@@ -30379,6 +30467,40 @@
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
+        },
+        {
+          "node_type": "item",
+          "title": "passwords",
+          "description": "Passwords and 2FA (TOTP) codes from Apple Passwords / iCloud Keychain, straight from zsh, without leaking them into history, scrollback, ps, or clipboard managers.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Apple Passwords & 2FA codes in your terminal: zsh plugin with Touch ID, AWS MFA, SSH/git/Docker helpers and make/npm hooks",
+            "homepage": null,
+            "id": 1472962631,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2026-11-26T11:26:42Z",
+            "open_issues": 0,
+            "owner": "hianbattiston",
+            "repo": "zsh-passwords",
+            "stars": 0,
+            "topics": [
+              "2fa",
+              "apple-passwords",
+              "aws",
+              "cli",
+              "icloud-keychain",
+              "macos",
+              "mfa",
+              "oh-my-zsh",
+              "password-manager",
+              "totp",
+              "zsh",
+              "zsh-plugin"
+            ]
+          },
+          "first_seen": "2026-11-28T04:09:24.789Z"
         },
         {
           "node_type": "item",
@@ -31550,7 +31672,7 @@
             "open_issues": 11,
             "owner": "microsoft",
             "repo": "inshellisense",
-            "stars": 10786,
+            "stars": 10788,
             "topics": [
               "autocomplete",
               "bash",
@@ -31585,7 +31707,7 @@
             "open_issues": 10,
             "owner": "zsh-users",
             "repo": "zsh-completions",
-            "stars": 7921,
+            "stars": 7923,
             "topics": [
               "completion",
               "shell",
@@ -31611,7 +31733,7 @@
             "open_issues": 141,
             "owner": "cantino",
             "repo": "mcfly",
-            "stars": 7832,
+            "stars": 7834,
             "topics": [
               "history",
               "rust",
@@ -31654,11 +31776,11 @@
             "id": 257400448,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-26T16:06:40Z",
+            "last_commit": "2026-11-27T21:39:34Z",
             "open_issues": 62,
             "owner": "carapace-sh",
             "repo": "carapace-bin",
-            "stars": 2026,
+            "stars": 2027,
             "topics": [
               "bash",
               "carapace",
@@ -31693,8 +31815,8 @@
             "id": 78602385,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-26T09:12:47Z",
-            "open_issues": 30,
+            "last_commit": "2026-11-28T00:02:43Z",
+            "open_issues": 31,
             "owner": "gradle",
             "repo": "gradle-completion",
             "stars": 1115,
@@ -31854,7 +31976,7 @@
             "id": 614199555,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-25T23:24:49Z",
+            "last_commit": "2026-11-27T05:54:57Z",
             "open_issues": 0,
             "owner": "sigoden",
             "repo": "argc-completions",
@@ -33125,27 +33247,6 @@
         },
         {
           "node_type": "item",
-          "title": "git-annex",
-          "description": "Allows tab completion for most git-annex commands.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "zsh completion for git-annex",
-            "homepage": null,
-            "id": 20237327,
-            "language": null,
-            "license": null,
-            "last_commit": "2016-10-11T14:18:35Z",
-            "open_issues": 7,
-            "owner": "Schnouki",
-            "repo": "git-annex-zsh-completion",
-            "stars": 17,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T06:15:34.618Z"
-        },
-        {
-          "node_type": "item",
           "title": "tinygo",
           "description": "Add tab completions for tinygo.",
           "children": [],
@@ -33169,6 +33270,27 @@
               "tinygo",
               "zsh"
             ]
+          },
+          "first_seen": "2026-08-28T06:15:34.618Z"
+        },
+        {
+          "node_type": "item",
+          "title": "git-annex",
+          "description": "Allows tab completion for most git-annex commands.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "zsh completion for git-annex",
+            "homepage": null,
+            "id": 20237327,
+            "language": null,
+            "license": null,
+            "last_commit": "2016-10-11T14:18:35Z",
+            "open_issues": 7,
+            "owner": "Schnouki",
+            "repo": "git-annex-zsh-completion",
+            "stars": 16,
+            "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
         },
@@ -33442,7 +33564,7 @@
             "id": 164330365,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T04:03:44Z",
+            "last_commit": "2026-11-27T20:32:46Z",
             "open_issues": 13,
             "owner": "jayree",
             "repo": "sfdx-autocomplete-plugin",
@@ -33778,7 +33900,7 @@
             "language": "Shell",
             "license": null,
             "last_commit": "2022-01-16T21:42:52Z",
-            "open_issues": 2,
+            "open_issues": 1,
             "owner": "ninrod",
             "repo": "pass-zsh-completion",
             "stars": 10,
@@ -35208,7 +35330,7 @@
             "id": 438413020,
             "language": "Shell",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-26T07:42:53Z",
+            "last_commit": "2026-11-27T07:42:06Z",
             "open_issues": 0,
             "owner": "jygastaud",
             "repo": "dagger-oh-my-zsh",
@@ -35699,6 +35821,38 @@
             ]
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
+        },
+        {
+          "node_type": "item",
+          "title": "dropdown",
+          "description": "A fast, flicker-free, themed live completion dropdown plugin for ZSH / oh-my-zsh — built on top of zsh-autocomplete and crafted for modern GPU terminals (Ghostty, Kitty, WezTerm, iTerm2, Alacritty).",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Fast, flicker-free, themed live completion dropdown for Zsh / Oh My Zsh (Mode 2026 + themes)",
+            "homepage": null,
+            "id": 1466869233,
+            "language": "C",
+            "license": "MIT",
+            "last_commit": "2026-11-21T20:09:25Z",
+            "open_issues": 0,
+            "owner": "ga2631",
+            "repo": "zsh-dropdown",
+            "stars": 1,
+            "topics": [
+              "ghostty",
+              "kitty",
+              "macos",
+              "oh-my-zsh",
+              "oh-my-zsh-plugin",
+              "terminal",
+              "wezterm",
+              "zsh",
+              "zsh-autocomplete",
+              "zsh-plugin"
+            ]
+          },
+          "first_seen": "2026-11-23T03:01:11.772Z"
         },
         {
           "node_type": "item",
@@ -36863,7 +37017,7 @@
             "open_issues": 36,
             "owner": "ryanoasis",
             "repo": "nerd-fonts",
-            "stars": 65314,
+            "stars": 65321,
             "topics": [
               "font",
               "font-awesome",
@@ -36898,7 +37052,7 @@
             "open_issues": 154,
             "owner": "romkatv",
             "repo": "powerlevel10k",
-            "stars": 55403,
+            "stars": 55407,
             "topics": [
               "zsh"
             ]
@@ -36921,7 +37075,7 @@
             "open_issues": 130,
             "owner": "spaceship-prompt",
             "repo": "spaceship-prompt",
-            "stars": 20616,
+            "stars": 20617,
             "topics": [
               "oh-my-zsh",
               "prompt",
@@ -36953,7 +37107,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "pure",
-            "stars": 14477,
+            "stars": 14478,
             "topics": [
               "git",
               "minimal",
@@ -37103,7 +37257,7 @@
             "open_issues": 30,
             "owner": "liquidprompt",
             "repo": "liquidprompt",
-            "stars": 4690,
+            "stars": 4689,
             "topics": [
               "bash",
               "linux-shell",
@@ -37155,7 +37309,7 @@
             "open_issues": 56,
             "owner": "arialdomartini",
             "repo": "oh-my-git",
-            "stars": 3714,
+            "stars": 3715,
             "topics": []
           },
           "first_seen": "2026-08-30T00:36:37.460Z"
@@ -37173,7 +37327,7 @@
             "language": "Go",
             "license": "GPL-3.0",
             "last_commit": "2026-08-11T21:18:47Z",
-            "open_issues": 88,
+            "open_issues": 89,
             "owner": "justjanne",
             "repo": "powerline-go",
             "stars": 2894,
@@ -37536,7 +37690,7 @@
             "open_issues": 22,
             "owner": "reujab",
             "repo": "silver",
-            "stars": 511,
+            "stars": 512,
             "topics": [
               "agnoster",
               "bash",
@@ -39419,6 +39573,40 @@
         },
         {
           "node_type": "item",
+          "title": "quantum",
+          "description": "Sleek, dynamic ZSH theme built for speed, style, and shell supremacy. Whether you're deep in Git or just vibing in your terminal, Quantum adapts to your flow.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A lightweight and configurable ZSH theme with git integration, built for oh-my-zsh",
+            "homepage": "https://github.com/ohmyzsh/ohmyzsh/wiki/External-themes#-quantum-theme",
+            "id": 1038612470,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2026-06-03T22:10:31Z",
+            "open_issues": 0,
+            "owner": "calebephrem",
+            "repo": "quantum-zsh",
+            "stars": 49,
+            "topics": [
+              "ohmyzsh",
+              "ohmyzsh-theme",
+              "quantum",
+              "quantum-theme",
+              "quantum-zsh",
+              "shell",
+              "shell-theme",
+              "theme",
+              "zsh",
+              "zsh-theme",
+              "zshell",
+              "zshell-theme"
+            ]
+          },
+          "first_seen": "2026-08-30T00:36:37.460Z"
+        },
+        {
+          "node_type": "item",
           "title": "hyper",
           "description": "Designed to work with the hyper terminal theme, includes status decorations.",
           "children": [],
@@ -39461,40 +39649,6 @@
             ]
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
-        },
-        {
-          "node_type": "item",
-          "title": "quantum",
-          "description": "Sleek, dynamic ZSH theme built for speed, style, and shell supremacy. Whether you're deep in Git or just vibing in your terminal, Quantum adapts to your flow.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A lightweight and configurable ZSH theme with git integration, built for oh-my-zsh",
-            "homepage": "https://github.com/ohmyzsh/ohmyzsh/wiki/External-themes#-quantum-theme",
-            "id": 1038612470,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2026-06-03T22:10:31Z",
-            "open_issues": 0,
-            "owner": "calebephrem",
-            "repo": "quantum-zsh",
-            "stars": 48,
-            "topics": [
-              "ohmyzsh",
-              "ohmyzsh-theme",
-              "quantum",
-              "quantum-theme",
-              "quantum-zsh",
-              "shell",
-              "shell-theme",
-              "theme",
-              "zsh",
-              "zsh-theme",
-              "zshell",
-              "zshell-theme"
-            ]
-          },
-          "first_seen": "2026-08-30T00:36:37.460Z"
         },
         {
           "node_type": "item",
@@ -42745,6 +42899,37 @@
         },
         {
           "node_type": "item",
+          "title": "shades of purple",
+          "description": "Purple theme for Windows terminal that is reminiscent of powerline.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 384559884,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2024-06-27T01:40:03Z",
+            "open_issues": 0,
+            "owner": "nmcc1212",
+            "repo": "shades-of-purple-windows-terminal",
+            "stars": 9,
+            "topics": [
+              "oh-my-zsh",
+              "oh-my-zsh-theme",
+              "shades-of-purple",
+              "shades-of-purple-theme",
+              "terminal",
+              "theme",
+              "windows-terminal",
+              "windows-terminal-theme",
+              "zsh"
+            ]
+          },
+          "first_seen": "2026-08-30T00:36:37.460Z"
+        },
+        {
+          "node_type": "item",
           "title": "theta",
           "description": "Includes and status decorations. Also has java, python, ruby, node, go and elixir version information.",
           "children": [],
@@ -43019,37 +43204,6 @@
             "repo": "robbyrussell-WIP-theme",
             "stars": 8,
             "topics": []
-          },
-          "first_seen": "2026-08-30T00:36:37.460Z"
-        },
-        {
-          "node_type": "item",
-          "title": "shades of purple",
-          "description": "Purple theme for Windows terminal that is reminiscent of powerline.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 384559884,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2024-06-27T01:40:03Z",
-            "open_issues": 0,
-            "owner": "nmcc1212",
-            "repo": "shades-of-purple-windows-terminal",
-            "stars": 8,
-            "topics": [
-              "oh-my-zsh",
-              "oh-my-zsh-theme",
-              "shades-of-purple",
-              "shades-of-purple-theme",
-              "terminal",
-              "theme",
-              "windows-terminal",
-              "windows-terminal-theme",
-              "zsh"
-            ]
           },
           "first_seen": "2026-08-30T00:36:37.460Z"
         },
@@ -43383,6 +43537,37 @@
             "repo": "matrix-zsh-theme",
             "stars": 7,
             "topics": []
+          },
+          "first_seen": "2026-08-30T00:36:37.460Z"
+        },
+        {
+          "node_type": "item",
+          "title": "steef (zimfw)",
+          "description": "A customizable version of steeef's theme.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A customizable version of steeef's prompt theme.",
+            "homepage": "https://zimfw.sh/docs/themes/",
+            "id": 163188910,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2026-03-06T23:48:07Z",
+            "open_issues": 0,
+            "owner": "zimfw",
+            "repo": "steeef",
+            "stars": 7,
+            "topics": [
+              "prompt",
+              "theme",
+              "zim",
+              "zimfw",
+              "zsh",
+              "zsh-plugin",
+              "zsh-plugins",
+              "zsh-prompt",
+              "zsh-theme"
+            ]
           },
           "first_seen": "2026-08-30T00:36:37.460Z"
         },
@@ -44286,37 +44471,6 @@
         },
         {
           "node_type": "item",
-          "title": "steef (zimfw)",
-          "description": "A customizable version of steeef's theme.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A customizable version of steeef's prompt theme.",
-            "homepage": "https://zimfw.sh/docs/themes/",
-            "id": 163188910,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2026-03-06T23:48:07Z",
-            "open_issues": 0,
-            "owner": "zimfw",
-            "repo": "steeef",
-            "stars": 6,
-            "topics": [
-              "prompt",
-              "theme",
-              "zim",
-              "zimfw",
-              "zsh",
-              "zsh-plugin",
-              "zsh-plugins",
-              "zsh-prompt",
-              "zsh-theme"
-            ]
-          },
-          "first_seen": "2026-08-30T00:36:37.460Z"
-        },
-        {
-          "node_type": "item",
           "title": "thm",
           "description": "Includes decorators for virtualenv, current directory and status.",
           "children": [],
@@ -45015,6 +45169,32 @@
               "oh-my-zsh",
               "shell-theme",
               "terminal-theme",
+              "zsh",
+              "zsh-theme"
+            ]
+          },
+          "first_seen": "2026-08-30T00:36:37.460Z"
+        },
+        {
+          "node_type": "item",
+          "title": "mtsh",
+          "description": "Multi-line prompt for multi-user and DevOps machines. Includes decorators for the date and time, the address of the interface that reaches the default route, CPU and memory use, the number of logged-in users, branch and status, and the exit code and duration of the last command. No fonts are required.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Oh my Zsh theme for programmer + DevOps at multiuser environment role. I build this for myself",
+            "homepage": null,
+            "id": 1105565778,
+            "language": "Shell",
+            "license": "GPL-3.0",
+            "last_commit": "2026-09-04T18:16:36Z",
+            "open_issues": 0,
+            "owner": "FPGArtktic",
+            "repo": "ohmyzsh-mtsh-theme",
+            "stars": 5,
+            "topics": [
+              "oh-my-zsh",
+              "oh-my-zsh-theme",
               "zsh",
               "zsh-theme"
             ]
@@ -45809,32 +45989,6 @@
             "repo": "mau",
             "stars": 4,
             "topics": []
-          },
-          "first_seen": "2026-08-30T00:36:37.460Z"
-        },
-        {
-          "node_type": "item",
-          "title": "mtsh",
-          "description": "Multi-line prompt for multi-user and DevOps machines. Includes decorators for the date and time, the address of the interface that reaches the default route, CPU and memory use, the number of logged-in users, branch and status, and the exit code and duration of the last command. No fonts are required.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Oh my Zsh theme for programmer + DevOps at multiuser environment role. I build this for myself",
-            "homepage": null,
-            "id": 1105565778,
-            "language": "Shell",
-            "license": "GPL-3.0",
-            "last_commit": "2026-09-04T18:16:36Z",
-            "open_issues": 0,
-            "owner": "FPGArtktic",
-            "repo": "ohmyzsh-mtsh-theme",
-            "stars": 4,
-            "topics": [
-              "oh-my-zsh",
-              "oh-my-zsh-theme",
-              "zsh",
-              "zsh-theme"
-            ]
           },
           "first_seen": "2026-08-30T00:36:37.460Z"
         },
@@ -48208,8 +48362,8 @@
             "id": 57256480,
             "language": "Shell",
             "license": "Unlicense",
-            "last_commit": "2026-11-14T00:14:29Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-27T20:37:23Z",
+            "open_issues": 1,
             "owner": "danielparks",
             "repo": "danielparks-zsh-theme",
             "stars": 2,
@@ -55613,6 +55767,27 @@
         },
         {
           "node_type": "item",
+          "title": "aurora",
+          "description": "Minimal theme with the Dracula color palette. Includes decorators for username@hostname, current directory and status.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1462461906,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2026-11-20T07:31:21Z",
+            "open_issues": 0,
+            "owner": "liweiganga",
+            "repo": "aurora-zsh-theme",
+            "stars": 0,
+            "topics": []
+          },
+          "first_seen": "2026-11-28T04:09:24.789Z"
+        },
+        {
+          "node_type": "item",
           "title": "australis",
           "description": "Lightweight theme with decorators for information and current directory. Requires plugin from oh-my-zsh.",
           "children": [],
@@ -57800,27 +57975,6 @@
         },
         {
           "node_type": "item",
-          "title": "joje",
-          "description": "Includes decorators for status and current directory.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "oh-my-zsh custom theme",
-            "homepage": null,
-            "id": 38931589,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2024-06-29T07:44:44Z",
-            "open_issues": 0,
-            "owner": "joje6",
-            "repo": "joje.zsh-theme",
-            "stars": 0,
-            "topics": []
-          },
-          "first_seen": "2026-08-30T00:36:37.460Z"
-        },
-        {
-          "node_type": "item",
           "title": "js-magic",
           "description": "A simplified take on af-magic. Includes current working directory and status decorations.",
           "children": [],
@@ -58278,7 +58432,7 @@
             "id": 1200561369,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-25T08:25:45Z",
+            "last_commit": "2026-11-27T06:35:13Z",
             "open_issues": 1,
             "owner": "dceoy",
             "repo": "litmus-zsh-theme",
@@ -59003,7 +59157,7 @@
             "id": 1346852133,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-15T02:02:12Z",
+            "last_commit": "2026-11-27T06:55:29Z",
             "open_issues": 0,
             "owner": "seankoji-com",
             "repo": "zsh-theme-nick",
@@ -62234,7 +62388,7 @@
             "open_issues": 36,
             "owner": "ryanoasis",
             "repo": "nerd-fonts",
-            "stars": 65314,
+            "stars": 65321,
             "topics": [
               "font",
               "font-awesome",
@@ -62269,7 +62423,7 @@
             "open_issues": 18,
             "owner": "subframe7536",
             "repo": "maple-font",
-            "stars": 29896,
+            "stars": 29913,
             "topics": [
               "coding-font",
               "font",
@@ -62320,10 +62474,10 @@
             "language": "JavaScript",
             "license": "OFL-1.1",
             "last_commit": "2026-11-26T14:41:30Z",
-            "open_issues": 96,
+            "open_issues": 97,
             "owner": "be5invis",
             "repo": "Iosevka",
-            "stars": 23413,
+            "stars": 23426,
             "topics": [
               "font",
               "iosevka",
@@ -62353,7 +62507,7 @@
             "open_issues": 72,
             "owner": "belluzj",
             "repo": "fantasque-sans",
-            "stars": 7481,
+            "stars": 7480,
             "topics": [
               "font",
               "monospace-font"
@@ -62445,7 +62599,7 @@
             "open_issues": 98,
             "owner": "zsh-users",
             "repo": "antigen",
-            "stars": 8364,
+            "stars": 8365,
             "topics": [
               "package-manager",
               "plugin-manager",
@@ -62492,7 +62646,7 @@
             "open_issues": 199,
             "owner": "sorin-ionescu",
             "repo": "prezto",
-            "stars": 14582,
+            "stars": 14584,
             "topics": [
               "cli",
               "framework",
@@ -62669,11 +62823,11 @@
                 "id": 248004667,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-23T23:00:52Z",
+                "last_commit": "2026-11-27T22:52:58Z",
                 "open_issues": 44,
                 "owner": "carapace-sh",
                 "repo": "carapace",
-                "stars": 1497,
+                "stars": 1498,
                 "topics": [
                   "bash",
                   "carapace",
@@ -62770,11 +62924,11 @@
                 "id": 272102149,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T21:50:44Z",
-                "open_issues": 18,
+                "last_commit": "2026-11-27T17:37:39Z",
+                "open_issues": 16,
                 "owner": "tqdm",
                 "repo": "shtab",
-                "stars": 485,
+                "stars": 486,
                 "topics": [
                   "argcomplete",
                   "argparse",
@@ -62870,10 +63024,10 @@
                 "language": "Python",
                 "license": "GPL-2.0",
                 "last_commit": "2023-01-03T17:53:38Z",
-                "open_issues": 7,
+                "open_issues": 6,
                 "owner": "RobSis",
                 "repo": "zsh-completion-generator",
-                "stars": 302,
+                "stars": 301,
                 "topics": [
                   "zsh-completions",
                   "zsh-plugins"
@@ -63025,8 +63179,8 @@
                 "id": 1437817890,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-18T10:52:53Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-28T03:22:34Z",
+                "open_issues": 2,
                 "owner": "anthonyGosme",
                 "repo": "speedrunner",
                 "stars": 25,
@@ -63429,7 +63583,7 @@
                 "open_issues": 0,
                 "owner": "awesome-foss",
                 "repo": "awesome-sysadmin",
-                "stars": 35839,
+                "stars": 35845,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -63460,7 +63614,7 @@
                 "open_issues": 158,
                 "owner": "k4m4",
                 "repo": "terminals-are-sexy",
-                "stars": 13165,
+                "stars": 13166,
                 "topics": [
                   "awesome-lists",
                   "cli-lovers",
@@ -63486,7 +63640,7 @@
                 "open_issues": 44,
                 "owner": "jondot",
                 "repo": "awesome-devenv",
-                "stars": 3417,
+                "stars": 3418,
                 "topics": []
               },
               "first_seen": "2026-08-30T00:36:37.460Z"
@@ -63566,7 +63720,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T04:27:49.291Z",
+    "last_updated": "2026-11-28T04:09:24.789Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of ZSH frameworks, plugins, themes and tutorials.",
@@ -63574,11 +63728,11 @@
       "id": 24878875,
       "language": "Shell",
       "license": "BSD-3-Clause",
-      "last_commit": "2026-11-24T17:26:39Z",
-      "open_issues": 6,
+      "last_commit": "2026-11-27T17:07:43Z",
+      "open_issues": 7,
       "owner": "unixorn",
       "repo": "awesome-zsh-plugins",
-      "stars": 18155,
+      "stars": 18159,
       "topics": [
         "awesome",
         "awesome-list",
@@ -63595,7 +63749,7 @@
         "zsh-theme"
       ]
     },
-    "original_repository_sha": "d21ae5007c6d2577deb78819290e30506a9f3790",
+    "original_repository_sha": "7f62a1391bc257c15b90ea22b8a7fbb8beabb996",
     "enhanced_repository": "enhansome/enhansome-zsh-plugins",
     "enhanced_repository_description": null,
     "title": "awesome-zsh-plugins with stars"
