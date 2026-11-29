@@ -230,7 +230,7 @@
             "id": 46225115,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-16T21:49:34Z",
+            "last_commit": "2026-11-28T22:48:07Z",
             "open_issues": 0,
             "owner": "alexbarton",
             "repo": "ax-zsh",
@@ -440,7 +440,7 @@
             "open_issues": 199,
             "owner": "sorin-ionescu",
             "repo": "prezto",
-            "stars": 14584,
+            "stars": 14585,
             "topics": [
               "cli",
               "framework",
@@ -565,10 +565,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-08-29T14:29:20Z",
-            "open_issues": 20,
+            "open_issues": 21,
             "owner": "rossmacarthur",
             "repo": "sheldon",
-            "stars": 1605,
+            "stars": 1606,
             "topics": [
               "bash",
               "oh-my-zsh",
@@ -761,7 +761,7 @@
             "language": "Awk",
             "license": "Apache-2.0",
             "last_commit": "2026-11-24T03:46:06Z",
-            "open_issues": 123,
+            "open_issues": 124,
             "owner": "x-cmd",
             "repo": "x-cmd",
             "stars": 4768,
@@ -927,7 +927,7 @@
             "open_issues": 14,
             "owner": "agkozak",
             "repo": "zcomet",
-            "stars": 236,
+            "stars": 237,
             "topics": [
               "package-manager",
               "plugin-manager",
@@ -1164,7 +1164,7 @@
             "open_issues": 31,
             "owner": "z-shell",
             "repo": "zi",
-            "stars": 916,
+            "stars": 917,
             "topics": [
               "all-in-one",
               "cli",
@@ -1240,7 +1240,7 @@
             "language": "Shell",
             "license": "MIT",
             "last_commit": "2026-11-24T12:02:47Z",
-            "open_issues": 122,
+            "open_issues": 123,
             "owner": "zdharma-continuum",
             "repo": "zinit",
             "stars": 4907,
@@ -1480,7 +1480,7 @@
                 "open_issues": 341,
                 "owner": "junegunn",
                 "repo": "fzf",
-                "stars": 84522,
+                "stars": 84569,
                 "topics": [
                   "bash",
                   "cli",
@@ -1538,7 +1538,7 @@
                 "open_issues": 42,
                 "owner": "zplug",
                 "repo": "zplug",
-                "stars": 6054,
+                "stars": 6055,
                 "topics": [
                   "zplug",
                   "zsh"
@@ -1558,16 +1558,16 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+                    "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
                     "homepage": "https://ohmyz.sh",
                     "id": 291137,
                     "language": "Shell",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T04:01:56Z",
-                    "open_issues": 114,
+                    "last_commit": "2026-11-28T22:03:57Z",
+                    "open_issues": 112,
                     "owner": "ohmyzsh",
                     "repo": "ohmyzsh",
-                    "stars": 190874,
+                    "stars": 190866,
                     "topics": [
                       "cli",
                       "cli-app",
@@ -1604,7 +1604,7 @@
                     "open_issues": 42,
                     "owner": "zplug",
                     "repo": "zplug",
-                    "stars": 6054,
+                    "stars": 6055,
                     "topics": [
                       "zplug",
                       "zsh"
@@ -1628,7 +1628,7 @@
             "open_issues": 42,
             "owner": "zplug",
             "repo": "zplug",
-            "stars": 6054,
+            "stars": 6055,
             "topics": [
               "zplug",
               "zsh"
@@ -2259,7 +2259,7 @@
             "open_issues": 36,
             "owner": "ryanoasis",
             "repo": "nerd-fonts",
-            "stars": 65321,
+            "stars": 65336,
             "topics": [
               "font",
               "font-awesome",
@@ -2294,7 +2294,7 @@
             "open_issues": 167,
             "owner": "microsoft",
             "repo": "cascadia-code",
-            "stars": 27977,
+            "stars": 27974,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -2336,7 +2336,7 @@
             "open_issues": 69,
             "owner": "githubnext",
             "repo": "monaspace",
-            "stars": 19860,
+            "stars": 19859,
             "topics": [
               "font",
               "fonts",
@@ -2363,7 +2363,7 @@
             "open_issues": 0,
             "owner": "mozilla",
             "repo": "Fira",
-            "stars": 5128,
+            "stars": 5127,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -2384,7 +2384,7 @@
             "open_issues": 23,
             "owner": "gabrielelana",
             "repo": "awesome-terminal-fonts",
-            "stars": 2524,
+            "stars": 2523,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -2455,7 +2455,7 @@
                 "open_issues": 199,
                 "owner": "sorin-ionescu",
                 "repo": "prezto",
-                "stars": 14584,
+                "stars": 14585,
                 "topics": [
                   "cli",
                   "framework",
@@ -2488,7 +2488,7 @@
                 "open_issues": 47,
                 "owner": "romkatv",
                 "repo": "zsh4humans",
-                "stars": 2307,
+                "stars": 2308,
                 "topics": [
                   "zsh"
                 ]
@@ -2981,7 +2981,7 @@
             "open_issues": 165,
             "owner": "ajeetdsouza",
             "repo": "zoxide",
-            "stars": 40811,
+            "stars": 40839,
             "topics": [
               "autojump",
               "bash",
@@ -3020,10 +3020,10 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-11-27T21:09:35Z",
-            "open_issues": 1998,
+            "open_issues": 2008,
             "owner": "zellij-org",
             "repo": "zellij",
-            "stars": 36317,
+            "stars": 36332,
             "topics": [
               "multiplexer",
               "terminal",
@@ -3048,7 +3048,7 @@
             "open_issues": 210,
             "owner": "zsh-users",
             "repo": "zsh-autosuggestions",
-            "stars": 36235,
+            "stars": 36232,
             "topics": [
               "autocomplete",
               "autosuggest",
@@ -3215,7 +3215,7 @@
             "open_issues": 7,
             "owner": "wfxr",
             "repo": "forgit",
-            "stars": 5097,
+            "stars": 5098,
             "topics": [
               "bash",
               "cli",
@@ -3244,7 +3244,7 @@
             "open_issues": 115,
             "owner": "Aloxaf",
             "repo": "fzf-tab",
-            "stars": 5001,
+            "stars": 5000,
             "topics": [
               "completion",
               "fzf",
@@ -3314,7 +3314,7 @@
             "open_issues": 152,
             "owner": "sobolevn",
             "repo": "git-secret",
-            "stars": 4061,
+            "stars": 4060,
             "topics": [
               "encryption",
               "git",
@@ -3410,7 +3410,7 @@
             "open_issues": 44,
             "owner": "zsh-users",
             "repo": "zsh-history-substring-search",
-            "stars": 3123,
+            "stars": 3124,
             "topics": [
               "command-history",
               "fish-shell",
@@ -3632,7 +3632,7 @@
             "open_issues": 53,
             "owner": "zdharma-continuum",
             "repo": "fast-syntax-highlighting",
-            "stars": 1781,
+            "stars": 1782,
             "topics": [
               "syntax-highlighting",
               "zinit",
@@ -3741,7 +3741,7 @@
             "open_issues": 6,
             "owner": "unixorn",
             "repo": "git-extra-commands",
-            "stars": 1176,
+            "stars": 1177,
             "topics": [
               "antigen",
               "bash",
@@ -3829,11 +3829,11 @@
             "id": 441537080,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-20T17:35:51Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-28T07:39:57Z",
+            "open_issues": 0,
             "owner": "kaplanelad",
             "repo": "shellfirm",
-            "stars": 955,
+            "stars": 954,
             "topics": [
               "agent",
               "ai",
@@ -3939,11 +3939,11 @@
             "id": 167840485,
             "language": "Shell",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T21:36:32Z",
-            "open_issues": 17,
+            "last_commit": "2026-11-28T22:08:22Z",
+            "open_issues": 16,
             "owner": "olets",
             "repo": "zsh-abbr",
-            "stars": 806,
+            "stars": 805,
             "topics": [
               "abbreviations",
               "cli",
@@ -4104,7 +4104,7 @@
             "open_issues": 7,
             "owner": "hlissner",
             "repo": "zsh-autopair",
-            "stars": 633,
+            "stars": 634,
             "topics": [
               "delimiters",
               "zsh",
@@ -4172,8 +4172,8 @@
             "id": 1176026038,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-25T18:47:53Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-28T20:31:58Z",
+            "open_issues": 4,
             "owner": "michel-kraemer",
             "repo": "zsh-patina",
             "stars": 577,
@@ -4278,7 +4278,7 @@
             "open_issues": 2,
             "owner": "romkatv",
             "repo": "zsh-defer",
-            "stars": 518,
+            "stars": 519,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -4311,6 +4311,27 @@
         },
         {
           "node_type": "item",
+          "title": "auto-notify",
+          "description": "Automatically sends out a notification when a long running task has completed.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": " ⏰ ZSH plugin that automatically sends out a notification when a long running task has completed.",
+            "homepage": null,
+            "id": 196757078,
+            "language": "Shell",
+            "license": "GPL-3.0",
+            "last_commit": "2025-06-23T09:03:13Z",
+            "open_issues": 31,
+            "owner": "MichaelAquilina",
+            "repo": "zsh-auto-notify",
+            "stars": 485,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T06:15:34.618Z"
+        },
+        {
+          "node_type": "item",
           "title": "fzf-history-search",
           "description": "Replaces with an fzf-driven history search that includes date/times.",
           "children": [],
@@ -4326,27 +4347,6 @@
             "owner": "joshskidmore",
             "repo": "zsh-fzf-history-search",
             "stars": 485,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T06:15:34.618Z"
-        },
-        {
-          "node_type": "item",
-          "title": "auto-notify",
-          "description": "Automatically sends out a notification when a long running task has completed.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": " ⏰ ZSH plugin that automatically sends out a notification when a long running task has completed.",
-            "homepage": null,
-            "id": 196757078,
-            "language": "Shell",
-            "license": "GPL-3.0",
-            "last_commit": "2025-06-23T09:03:13Z",
-            "open_issues": 31,
-            "owner": "MichaelAquilina",
-            "repo": "zsh-auto-notify",
-            "stars": 484,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -4409,7 +4409,7 @@
             "open_issues": 7,
             "owner": "unixorn",
             "repo": "fzf-zsh-plugin",
-            "stars": 439,
+            "stars": 440,
             "topics": [
               "command-history",
               "fzf",
@@ -4972,7 +4972,7 @@
             "open_issues": 2,
             "owner": "unixorn",
             "repo": "tumult.plugin.zsh",
-            "stars": 220,
+            "stars": 221,
             "topics": [
               "antigen",
               "hacktoberfest",
@@ -5077,7 +5077,7 @@
             "id": 105364717,
             "language": "Shell",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-26T13:02:01Z",
+            "last_commit": "2026-11-28T20:44:59Z",
             "open_issues": 7,
             "owner": "kutsan",
             "repo": "zsh-system-clipboard",
@@ -5408,7 +5408,7 @@
             "open_issues": 6,
             "owner": "zdharma-continuum",
             "repo": "history-search-multi-word",
-            "stars": 131,
+            "stars": 132,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -5945,7 +5945,7 @@
             "id": 208718711,
             "language": "Shell",
             "license": "Unlicense",
-            "last_commit": "2026-11-25T18:52:43Z",
+            "last_commit": "2026-11-28T17:14:24Z",
             "open_issues": 16,
             "owner": "AndydeCleyre",
             "repo": "zpy",
@@ -6111,7 +6111,7 @@
             "language": "Shell",
             "license": "MIT",
             "last_commit": "2026-11-22T05:44:32Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "tinted-theming",
             "repo": "tinted-shell",
             "stars": 94,
@@ -6265,20 +6265,21 @@
           "description": "Extend history so that it can be queried by SQL.",
           "children": [],
           "repo_info": {
-            "archived": true,
-            "description": "A plugin for zsh history extended by golang, dealing it like SQL",
+            "archived": false,
+            "description": "Search your zsh history in place, by directory and by repository",
             "homepage": null,
             "id": 81331137,
             "language": "Go",
-            "license": null,
-            "last_commit": "2018-08-05T12:47:44Z",
+            "license": "MIT",
+            "last_commit": "2026-11-29T02:45:13Z",
             "open_issues": 3,
             "owner": "babarot",
             "repo": "zsh-history",
             "stars": 83,
             "topics": [
+              "cli",
               "go",
-              "golang",
+              "history",
               "zsh",
               "zsh-plugin"
             ]
@@ -6465,7 +6466,7 @@
             "open_issues": 2,
             "owner": "unixorn",
             "repo": "warhol.plugin.zsh",
-            "stars": 73,
+            "stars": 74,
             "topics": [
               "grc",
               "hacktoberfest",
@@ -6648,6 +6649,48 @@
         },
         {
           "node_type": "item",
+          "title": "zest",
+          "description": "Fig-style autocomplete popup for macOS. Shows subcommands, options, git branches and files with descriptions under the cursor in Terminal.app, iTerm2, Ghostty, VS Code and Cursor. Specs for 1,500 commands; new ones are a YAML file.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Fig / Kiro CLI / Amazon Q alternative: IDE-style autocomplete popup for zsh on macOS. Subcommands, options, git branches and files with descriptions in Terminal, iTerm2, Ghostty, VS Code and Cursor. Native Swift, 1,500 commands, MIT.",
+            "homepage": "https://rostik32.github.io/zest/",
+            "id": 1459230988,
+            "language": "Swift",
+            "license": "MIT",
+            "last_commit": "2026-11-17T20:57:04Z",
+            "open_issues": 2,
+            "owner": "rostik32",
+            "repo": "zest",
+            "stars": 70,
+            "topics": [
+              "amazon-q",
+              "autocomplete",
+              "autocompletion",
+              "developer-tools",
+              "fig",
+              "fig-alternative",
+              "ghostty",
+              "iterm2",
+              "kiro",
+              "macos",
+              "macos-app",
+              "menubar-app",
+              "productivity",
+              "shell",
+              "swift",
+              "swiftui",
+              "terminal",
+              "zsh",
+              "zsh-completions",
+              "zsh-plugin"
+            ]
+          },
+          "first_seen": "2026-11-17T04:43:34.454Z"
+        },
+        {
+          "node_type": "item",
           "title": "crash",
           "description": "Adds proper error handling, exceptions and try/catch for ZSH.",
           "children": [],
@@ -6693,48 +6736,6 @@
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
-        },
-        {
-          "node_type": "item",
-          "title": "zest",
-          "description": "Fig-style autocomplete popup for macOS. Shows subcommands, options, git branches and files with descriptions under the cursor in Terminal.app, iTerm2, Ghostty, VS Code and Cursor. Specs for 1,500 commands; new ones are a YAML file.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Fig / Kiro CLI / Amazon Q alternative: IDE-style autocomplete popup for zsh on macOS. Subcommands, options, git branches and files with descriptions in Terminal, iTerm2, Ghostty, VS Code and Cursor. Native Swift, 1,500 commands, MIT.",
-            "homepage": "https://rostik32.github.io/zest/",
-            "id": 1459230988,
-            "language": "Swift",
-            "license": "MIT",
-            "last_commit": "2026-11-17T20:57:04Z",
-            "open_issues": 2,
-            "owner": "rostik32",
-            "repo": "zest",
-            "stars": 69,
-            "topics": [
-              "amazon-q",
-              "autocomplete",
-              "autocompletion",
-              "developer-tools",
-              "fig",
-              "fig-alternative",
-              "ghostty",
-              "iterm2",
-              "kiro",
-              "macos",
-              "macos-app",
-              "menubar-app",
-              "productivity",
-              "shell",
-              "swift",
-              "swiftui",
-              "terminal",
-              "zsh",
-              "zsh-completions",
-              "zsh-plugin"
-            ]
-          },
-          "first_seen": "2026-11-17T04:43:34.454Z"
         },
         {
           "node_type": "item",
@@ -7279,7 +7280,7 @@
             "open_issues": 0,
             "owner": "ellie",
             "repo": "atuin",
-            "stars": 52,
+            "stars": 53,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -7757,7 +7758,7 @@
             "language": "Shell",
             "license": "MIT",
             "last_commit": "2026-10-26T20:43:25Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "Michael-Matta1",
             "repo": "zsh-edit-select",
             "stars": 44,
@@ -9174,6 +9175,27 @@
         },
         {
           "node_type": "item",
+          "title": "autoupdate-antigen",
+          "description": "Antigen doesn't do automatic updates like oh-my-zsh. This plugin adds auto updating for , both of and the bundles loaded in your configuration.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Add automatic updating to antigen",
+            "homepage": null,
+            "id": 17130277,
+            "language": "Shell",
+            "license": null,
+            "last_commit": "2018-08-09T13:45:59Z",
+            "open_issues": 2,
+            "owner": "unixorn",
+            "repo": "autoupdate-antigen.zshplugin",
+            "stars": 28,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T06:15:34.618Z"
+        },
+        {
+          "node_type": "item",
           "title": "command-not-found (tarrasch)",
           "description": "A mirror of the oh-my-zsh command-not-found plugin so you don't have to include all of oh-my-zsh.",
           "children": [],
@@ -9302,27 +9324,6 @@
               "zsh-plugin",
               "zsh-plugins"
             ]
-          },
-          "first_seen": "2026-08-28T06:15:34.618Z"
-        },
-        {
-          "node_type": "item",
-          "title": "autoupdate-antigen",
-          "description": "Antigen doesn't do automatic updates like oh-my-zsh. This plugin adds auto updating for , both of and the bundles loaded in your configuration.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Add automatic updating to antigen",
-            "homepage": null,
-            "id": 17130277,
-            "language": "Shell",
-            "license": null,
-            "last_commit": "2018-08-09T13:45:59Z",
-            "open_issues": 2,
-            "owner": "unixorn",
-            "repo": "autoupdate-antigen.zshplugin",
-            "stars": 27,
-            "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
         },
@@ -9864,6 +9865,31 @@
         },
         {
           "node_type": "item",
+          "title": "mise (wintermi)",
+          "description": "Plugin for mise (formerly called rtx) a fast polyglot version manager, replacing tools like , , , , , , etc.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A zsh plugin for `mise` a polyglot tool version manager. It replaces tools like asdf, nvm, pyenv, rbenv, etc.",
+            "homepage": null,
+            "id": 741969266,
+            "language": "Shell",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-01T14:51:53Z",
+            "open_issues": 0,
+            "owner": "wintermi",
+            "repo": "zsh-mise",
+            "stars": 23,
+            "topics": [
+              "mise",
+              "zsh",
+              "zsh-plugin"
+            ]
+          },
+          "first_seen": "2026-08-28T06:15:34.618Z"
+        },
+        {
+          "node_type": "item",
           "title": "safe-venv-auto",
           "description": "A security-aware ZSH plugin that automatically activates and deactivates Python virtual environments as you navigate directories, with built-in protection against untrusted environments.",
           "children": [],
@@ -9972,31 +9998,6 @@
             "repo": "gitio-zsh",
             "stars": 22,
             "topics": []
-          },
-          "first_seen": "2026-08-28T06:15:34.618Z"
-        },
-        {
-          "node_type": "item",
-          "title": "mise (wintermi)",
-          "description": "Plugin for mise (formerly called rtx) a fast polyglot version manager, replacing tools like , , , , , , etc.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A zsh plugin for `mise` a polyglot tool version manager. It replaces tools like asdf, nvm, pyenv, rbenv, etc.",
-            "homepage": null,
-            "id": 741969266,
-            "language": "Shell",
-            "license": "Apache-2.0",
-            "last_commit": "2026-11-01T14:51:53Z",
-            "open_issues": 0,
-            "owner": "wintermi",
-            "repo": "zsh-mise",
-            "stars": 22,
-            "topics": [
-              "mise",
-              "zsh",
-              "zsh-plugin"
-            ]
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
         },
@@ -13697,8 +13698,8 @@
             "id": 1437075568,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-24T13:11:40Z",
-            "open_issues": 15,
+            "last_commit": "2026-11-28T05:46:25Z",
+            "open_issues": 14,
             "owner": "ysb3996-blip",
             "repo": "oops",
             "stars": 10,
@@ -16926,7 +16927,7 @@
             "id": 1091598164,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-28T01:52:32Z",
+            "last_commit": "2026-11-29T00:33:01Z",
             "open_issues": 1,
             "owner": "Automaat",
             "repo": "zsh-clean-history",
@@ -17968,7 +17969,7 @@
             "id": 936142683,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-27T07:18:38Z",
+            "last_commit": "2026-11-28T06:50:47Z",
             "open_issues": 0,
             "owner": "phucisstupid",
             "repo": "cowsay.zsh",
@@ -18699,8 +18700,8 @@
             "id": 1377050537,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T07:09:56Z",
-            "open_issues": 5,
+            "last_commit": "2026-11-28T18:22:54Z",
+            "open_issues": 6,
             "owner": "reactivepixels",
             "repo": "sparklebios",
             "stars": 5,
@@ -19847,7 +19848,7 @@
             "id": 1375917329,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:17:39Z",
+            "last_commit": "2026-11-28T15:59:32Z",
             "open_issues": 1,
             "owner": "FindMalek",
             "repo": "guesswork",
@@ -25013,7 +25014,7 @@
             "id": 1078393029,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-09-22T13:47:31Z",
+            "last_commit": "2026-11-28T11:00:43Z",
             "open_issues": 0,
             "owner": "kiki-ki",
             "repo": "rura",
@@ -26230,7 +26231,7 @@
             "id": 1385662001,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-09-24T14:40:35Z",
+            "last_commit": "2026-11-28T11:00:36Z",
             "open_issues": 1,
             "owner": "kiki-ki",
             "repo": "chuchu",
@@ -26758,7 +26759,7 @@
             "id": 1021268545,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T01:59:02Z",
+            "last_commit": "2026-11-29T02:16:03Z",
             "open_issues": 2,
             "owner": "shields",
             "repo": "git-prompt-watcher",
@@ -31672,7 +31673,7 @@
             "open_issues": 11,
             "owner": "microsoft",
             "repo": "inshellisense",
-            "stars": 10788,
+            "stars": 10792,
             "topics": [
               "autocomplete",
               "bash",
@@ -31707,7 +31708,7 @@
             "open_issues": 10,
             "owner": "zsh-users",
             "repo": "zsh-completions",
-            "stars": 7923,
+            "stars": 7922,
             "topics": [
               "completion",
               "shell",
@@ -31776,11 +31777,11 @@
             "id": 257400448,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-27T21:39:34Z",
-            "open_issues": 62,
+            "last_commit": "2026-11-28T23:33:39Z",
+            "open_issues": 63,
             "owner": "carapace-sh",
             "repo": "carapace-bin",
-            "stars": 2027,
+            "stars": 2030,
             "topics": [
               "bash",
               "carapace",
@@ -31976,11 +31977,11 @@
             "id": 614199555,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-27T05:54:57Z",
+            "last_commit": "2026-11-28T11:33:38Z",
             "open_issues": 0,
             "owner": "sigoden",
             "repo": "argc-completions",
-            "stars": 467,
+            "stars": 468,
             "topics": [
               "bash",
               "bash-completions",
@@ -33575,6 +33576,31 @@
         },
         {
           "node_type": "item",
+          "title": "complete-mac",
+          "description": "Add completions for macOS , , , and commands.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "ZSH completions for macOS system commands",
+            "homepage": null,
+            "id": 424979760,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2022-09-07T22:39:54Z",
+            "open_issues": 0,
+            "owner": "vitkabele",
+            "repo": "complete-mac",
+            "stars": 11,
+            "topics": [
+              "macos",
+              "ohmyzsh-plugin",
+              "zsh"
+            ]
+          },
+          "first_seen": "2026-08-28T06:15:34.618Z"
+        },
+        {
+          "node_type": "item",
           "title": "ollama",
           "description": "Tab command completion for Ollama AI models management.",
           "children": [],
@@ -33761,31 +33787,6 @@
               "zsh",
               "zsh-completions",
               "zshell"
-            ]
-          },
-          "first_seen": "2026-08-28T06:15:34.618Z"
-        },
-        {
-          "node_type": "item",
-          "title": "complete-mac",
-          "description": "Add completions for macOS , , , and commands.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "ZSH completions for macOS system commands",
-            "homepage": null,
-            "id": 424979760,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2022-09-07T22:39:54Z",
-            "open_issues": 0,
-            "owner": "vitkabele",
-            "repo": "complete-mac",
-            "stars": 10,
-            "topics": [
-              "macos",
-              "ohmyzsh-plugin",
-              "zsh"
             ]
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -35330,7 +35331,7 @@
             "id": 438413020,
             "language": "Shell",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T07:42:06Z",
+            "last_commit": "2026-11-28T07:10:10Z",
             "open_issues": 0,
             "owner": "jygastaud",
             "repo": "dagger-oh-my-zsh",
@@ -37017,7 +37018,7 @@
             "open_issues": 36,
             "owner": "ryanoasis",
             "repo": "nerd-fonts",
-            "stars": 65321,
+            "stars": 65336,
             "topics": [
               "font",
               "font-awesome",
@@ -37052,7 +37053,7 @@
             "open_issues": 154,
             "owner": "romkatv",
             "repo": "powerlevel10k",
-            "stars": 55407,
+            "stars": 55406,
             "topics": [
               "zsh"
             ]
@@ -37107,7 +37108,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "pure",
-            "stars": 14478,
+            "stars": 14479,
             "topics": [
               "git",
               "minimal",
@@ -37288,7 +37289,7 @@
             "open_issues": 80,
             "owner": "agnoster",
             "repo": "agnoster-zsh-theme",
-            "stars": 4237,
+            "stars": 4238,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -37537,7 +37538,7 @@
             "open_issues": 0,
             "owner": "reobin",
             "repo": "typewritten",
-            "stars": 948,
+            "stars": 949,
             "topics": [
               "async",
               "git",
@@ -41457,6 +41458,41 @@
         },
         {
           "node_type": "item",
+          "title": "starship",
+          "description": "Minimal, fast, extremely customizable. See starship-studio for easier customization.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Visual editor & preset gallery for the Starship prompt: preview Powerline themes live and export starship.toml",
+            "homepage": "https://felipecm-br.github.io/starship-studio/",
+            "id": 1391015980,
+            "language": "HTML",
+            "license": "MIT",
+            "last_commit": "2026-11-20T19:45:37Z",
+            "open_issues": 0,
+            "owner": "felipecm-br",
+            "repo": "starship-studio",
+            "stars": 15,
+            "topics": [
+              "dotfiles",
+              "nerd-fonts",
+              "powerline",
+              "prompt",
+              "shell-prompt",
+              "starship",
+              "starship-prompt",
+              "starship-toml",
+              "terminal",
+              "theme-generator",
+              "unixporn",
+              "vanilla-js",
+              "zsh"
+            ]
+          },
+          "first_seen": "2026-11-01T01:24:05.220Z"
+        },
+        {
+          "node_type": "item",
           "title": "acenoster",
           "description": "A multi-purpose theme with very detailed and support. Also includes decorators for AWS profile name, virtual environment name if any, number of background tasks, current directory and previous command's exit code if non-zero.",
           "children": [],
@@ -41545,41 +41581,6 @@
             ]
           },
           "first_seen": "2026-08-30T00:36:37.460Z"
-        },
-        {
-          "node_type": "item",
-          "title": "starship",
-          "description": "Minimal, fast, extremely customizable. See starship-studio for easier customization.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Visual editor & preset gallery for the Starship prompt: preview Powerline themes live and export starship.toml",
-            "homepage": "https://felipecm-br.github.io/starship-studio/",
-            "id": 1391015980,
-            "language": "HTML",
-            "license": "MIT",
-            "last_commit": "2026-11-20T19:45:37Z",
-            "open_issues": 0,
-            "owner": "felipecm-br",
-            "repo": "starship-studio",
-            "stars": 14,
-            "topics": [
-              "dotfiles",
-              "nerd-fonts",
-              "powerline",
-              "prompt",
-              "shell-prompt",
-              "starship",
-              "starship-prompt",
-              "starship-toml",
-              "terminal",
-              "theme-generator",
-              "unixporn",
-              "vanilla-js",
-              "zsh"
-            ]
-          },
-          "first_seen": "2026-11-01T01:24:05.220Z"
         },
         {
           "node_type": "item",
@@ -62388,7 +62389,7 @@
             "open_issues": 36,
             "owner": "ryanoasis",
             "repo": "nerd-fonts",
-            "stars": 65321,
+            "stars": 65336,
             "topics": [
               "font",
               "font-awesome",
@@ -62420,10 +62421,10 @@
             "language": "Python",
             "license": "OFL-1.1",
             "last_commit": "2026-11-26T15:46:38Z",
-            "open_issues": 18,
+            "open_issues": 19,
             "owner": "subframe7536",
             "repo": "maple-font",
-            "stars": 29913,
+            "stars": 29918,
             "topics": [
               "coding-font",
               "font",
@@ -62477,7 +62478,7 @@
             "open_issues": 97,
             "owner": "be5invis",
             "repo": "Iosevka",
-            "stars": 23426,
+            "stars": 23423,
             "topics": [
               "font",
               "iosevka",
@@ -62531,7 +62532,7 @@
             "open_issues": 23,
             "owner": "gabrielelana",
             "repo": "awesome-terminal-fonts",
-            "stars": 2524,
+            "stars": 2523,
             "topics": []
           },
           "first_seen": "2026-08-28T06:15:34.618Z"
@@ -62646,7 +62647,7 @@
             "open_issues": 199,
             "owner": "sorin-ionescu",
             "repo": "prezto",
-            "stars": 14584,
+            "stars": 14585,
             "topics": [
               "cli",
               "framework",
@@ -62729,7 +62730,7 @@
             "open_issues": 42,
             "owner": "zplug",
             "repo": "zplug",
-            "stars": 6054,
+            "stars": 6055,
             "topics": [
               "zplug",
               "zsh"
@@ -62794,11 +62795,11 @@
                 "id": 6762625,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T15:35:10Z",
+                "last_commit": "2026-11-29T01:02:59Z",
                 "open_issues": 66,
                 "owner": "kislyuk",
                 "repo": "argcomplete",
-                "stars": 1595,
+                "stars": 1596,
                 "topics": [
                   "argparse",
                   "bash",
@@ -62827,7 +62828,7 @@
                 "open_issues": 44,
                 "owner": "carapace-sh",
                 "repo": "carapace",
-                "stars": 1498,
+                "stars": 1500,
                 "topics": [
                   "bash",
                   "carapace",
@@ -62865,7 +62866,7 @@
                 "open_issues": 115,
                 "owner": "shellspec",
                 "repo": "shellspec",
-                "stars": 1408,
+                "stars": 1409,
                 "topics": [
                   "bash",
                   "bdd",
@@ -62904,7 +62905,7 @@
                 "open_issues": 5,
                 "owner": "romkatv",
                 "repo": "zsh-bench",
-                "stars": 1055,
+                "stars": 1054,
                 "topics": [
                   "performance",
                   "zsh"
@@ -62928,7 +62929,7 @@
                 "open_issues": 16,
                 "owner": "tqdm",
                 "repo": "shtab",
-                "stars": 486,
+                "stars": 487,
                 "topics": [
                   "argcomplete",
                   "argparse",
@@ -62998,7 +62999,7 @@
                 "id": 41087,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2025-10-05T23:45:51Z",
+                "last_commit": "2026-11-28T20:25:24Z",
                 "open_issues": 6,
                 "owner": "Trepan-Debuggers",
                 "repo": "zshdb",
@@ -63179,8 +63180,8 @@
                 "id": 1437817890,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T03:22:34Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-28T18:37:08Z",
+                "open_issues": 1,
                 "owner": "anthonyGosme",
                 "repo": "speedrunner",
                 "stars": 25,
@@ -63387,7 +63388,7 @@
                 "id": 626611971,
                 "language": "Shell",
                 "license": null,
-                "last_commit": "2026-10-30T17:10:08Z",
+                "last_commit": "2026-11-28T18:05:28Z",
                 "open_issues": 0,
                 "owner": "zetlen",
                 "repo": "zsh-completion-generators",
@@ -63583,7 +63584,7 @@
                 "open_issues": 0,
                 "owner": "awesome-foss",
                 "repo": "awesome-sysadmin",
-                "stars": 35845,
+                "stars": 35856,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -63614,7 +63615,7 @@
                 "open_issues": 158,
                 "owner": "k4m4",
                 "repo": "terminals-are-sexy",
-                "stars": 13166,
+                "stars": 13167,
                 "topics": [
                   "awesome-lists",
                   "cli-lovers",
@@ -63720,7 +63721,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:09:24.789Z",
+    "last_updated": "2026-11-29T03:11:19.073Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of ZSH frameworks, plugins, themes and tutorials.",
@@ -63729,10 +63730,10 @@
       "language": "Shell",
       "license": "BSD-3-Clause",
       "last_commit": "2026-11-27T17:07:43Z",
-      "open_issues": 7,
+      "open_issues": 8,
       "owner": "unixorn",
       "repo": "awesome-zsh-plugins",
-      "stars": 18159,
+      "stars": 18160,
       "topics": [
         "awesome",
         "awesome-list",
